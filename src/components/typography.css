@@ -1,0 +1,31 @@
+.stroke-monument {
+  -webkit-text-stroke: 6px #5000ad;
+}
+
+.monument-shadowLowerTxt {
+ 
+text-shadow:0 0 20px white,0 0 20px #910394, -5px 5px 1px #910394, -10px 10px 0px #4798ea, -15px 15px 0px #00bdbd;
+
+}
+
+.party-style-underlay{
+    stroke-width: 15px;
+    stroke: #ff6b01;
+    /* fill: #ff3d02; */
+    font-size: 50px;
+    font-family: 'Negrita Pro';
+    letter-spacing: 1px;
+}   
+.party-style-overlay{
+    font-size: 50px;
+    font-family: 'Negrita Pro';
+    font-weight: 900;
+    letter-spacing: 1px;
+    fill: #e20202;
+}
+
+@media screen and (max-width>780) {
+}
+
+@media screen and (max-width>780) {
+}

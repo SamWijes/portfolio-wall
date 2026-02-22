@@ -71,7 +71,7 @@ export default function SignatureBoard() {
   const colors = ['#000000', '#FF0000', '#0000FF', '#00FF00', '#FF00FF', '#FFA500'];
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gradient-to-br from-purple-100 to-blue-100 p-8">
+    <div className="flex flex-col items-center justify-center min-h-screen bg-linear-to-br from-purple-100 to-blue-100 p-8">
       <div className="bg-white rounded-lg shadow-2xl p-8 max-w-4xl w-full">
         <h1 className="text-4xl font-bold text-center mb-2 text-gray-800">
           ✍️ Signature Board

@@ -1,0 +1,83 @@
+@import url('https://db.onlinewebfonts.com/c/3a2722f42b9140199b8b848eed3f0fbd?family=Handelson+W00+Two');
+
+
+.bold-text {
+  font-family: "Handelson W00 Two";
+  font-size: 140px;
+  /* font-weight: 10; */
+  color: #f43c04;
+  letter-spacing: -4px;
+  line-height: 0.85;
+  text-transform: uppercase;
+  transform: rotate(-5deg) skewY(-2deg);
+  position: relative;
+  padding-bottom: 5px;
+  
+  /* Layered shadow for depth and brushstroke effect */
+  /* text-shadow: 
+    3px 3px 0px rgba(255, 87, 34, 0.3),
+    6px 6px 0px rgba(255, 87, 34, 0.2),
+    9px 9px 0px rgba(255, 87, 34, 0.1),
+    2px 2px 8px rgba(0, 0, 0, 0.15);
+   */
+  /* Rough painted edge effect */
+  filter: drop-shadow(0 2px 3px rgba(255, 87, 34, 0.4));
+}
+
+/* moves text styling - Teal with dynamic italic brushstroke */
+.moves-text {
+  font-family: "Handelson W00 Two";
+  font-size: 110px;
+  color: #0097A7;
+  letter-spacing: -2px;
+  line-height: 1;
+  font-style: italic;
+  transform: rotate(-8deg) skewX(-5deg);
+  position: relative;
+  margin-top: -30px;
+  margin-left: 20px;
+  
+  
+}
+
+
+/* Add slight texture/grain effect to simulate paint */
+.bold-text::before,
+.moves-text::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .bold-text {
+    font-size: 100px;
+  }
+  
+  .moves-text {
+    font-size: 80px;
+    margin-left: 15px;
+    margin-top: -25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bold-text {
+    font-size: 70px;
+    letter-spacing: -2px;
+  }
+  
+  .moves-text {
+    font-size: 55px;
+    margin-left: 10px;
+    margin-top: -15px;
+  }
+}

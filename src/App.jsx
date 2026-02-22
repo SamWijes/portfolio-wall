@@ -4,9 +4,10 @@ import DrawingApp from './pages/DrawingApp'
 import { Route, Routes } from 'react-router-dom'
 import SignatureBoard from './pages/SignatureBoard'
 import LeatherSignatureBoard from './pages/LeatherSignatureBoard'
+import TestFont from './pages/TestFont'
 
 function App() {
- 
+  
 
   return (
     <>
@@ -14,6 +15,7 @@ function App() {
       <Route path='/' element={<DrawingApp/>}/>
       <Route path='/wall' element={<SignatureBoard/>}/>
       <Route path='/leather' element={<LeatherSignatureBoard/>}/>
+      <Route path='/test' element={<TestFont/>}/>
       </Routes>
     </>
   )
