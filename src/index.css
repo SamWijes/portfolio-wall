@@ -13,11 +13,22 @@
     font-family: "Negrita Pro";
     src: url("./assets/Negrita-Pro/NegritaPro.woff")format("woff");
 }
+@font-face {
+    font-family:"Lost In South" ;
+    src: url("./assets/lost-in-south/Lost\ in\ South.woff")format("woff");
+}
+
+@font-face {
+    font-family: "Meila";
+    src: url("./assets/meila/MeilaArabicDEMO-Solid.woff")format("woff")
+}
 
 @theme{
 
    --font-monument: "Monument Extended Bold";
-   
+   --font-Negrita:"Negrita Pro";
+   --font-Lost:"Lost In South" ;
+   --font-MeilaArabic:"Meila" ;
    
    
 }
